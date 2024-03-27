@@ -8,6 +8,9 @@ Features are as follows:
 3. Smart system can sense current environment.
 
 
+### Related repo link
+* [!Buildroot](https://github.com/buildroot/buildroot/tree/954aeb7c721bf7edd56832650e8ebfb3b5c6fbd3)
+
 
 
 
