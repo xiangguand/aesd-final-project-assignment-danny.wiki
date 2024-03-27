@@ -7,6 +7,8 @@ Features are as follows:
 2. Authorized card(tag) will open door(In this project I use LED to indicate).
 3. Smart system can sense current environment.
 
+### Overview
+https://github.com/xiangguand/aesd-final-project-assignment-danny/wiki/Project-Overview
 
 ### Associated repo refers to the following links
 * [Buildroot](https://github.com/buildroot/buildroot/tree/954aeb7c721bf7edd56832650e8ebfb3b5c6fbd3)
