@@ -37,4 +37,5 @@ Only myself.
 Only myself.
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+The link below is one of schedule wiki pages.
+https://github.com/users/xiangguand/projects/1
